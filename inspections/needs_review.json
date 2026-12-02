@@ -1214,7 +1214,7 @@
     "name": "MAD MUSHROOM OF UK",
     "address": "561 S BROADWAY STE 135",
     "is_active": true,
-    "current_score": 89,
+    "current_score": 97,
     "proposed_primary_category": "Retail Food & Vending",
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
@@ -2178,15 +2178,15 @@
     "reason": "no reliable deterministic classification"
   },
   {
-    "id": "est_0fc7ae6d203b093e5080dbdf",
-    "name": "TIMMYS CLAYS MILL - TIMMY TWO TIMES",
-    "address": "3330 PARTNER PL. STE 114",
+    "id": "est_ec077bd64f6fa89623e00424",
+    "name": "TIMMY TWO TIMES",
+    "address": "3330 PARTNER PL SUITE 114",
     "is_active": true,
-    "current_score": 99,
-    "proposed_primary_category": "Retail Food & Vending",
-    "proposed_establishment_type": "Food / Retail Permit",
-    "confidence": 0.55,
-    "reason": "food inspection history without a reliable business-type cue"
+    "current_score": null,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
   },
   {
     "id": "est_ef600c97a6ba8567223abb19",
@@ -6493,6 +6493,17 @@
     "id": "est_a325fbc70741ec8ca5b83642",
     "name": "THE WOK",
     "address": "537 A WALLER AVENUE",
+    "is_active": false,
+    "current_score": 99,
+    "proposed_primary_category": "Retail Food & Vending",
+    "proposed_establishment_type": "Food / Retail Permit",
+    "confidence": 0.55,
+    "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
+    "id": "est_0fc7ae6d203b093e5080dbdf",
+    "name": "TIMMYS CLAYS MILL - TIMMY TWO TIMES",
+    "address": "3330 PARTNER PL. STE 114",
     "is_active": false,
     "current_score": 99,
     "proposed_primary_category": "Retail Food & Vending",
