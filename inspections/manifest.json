@@ -3,15 +3,15 @@
   "county_code": 34,
   "source": "https://public.cdpehs.com/KYEnvPBL/VW_PUBLIC_EST_INSP/ShowVW_PUBLIC_EST_INSPTable.aspx?COUNTY=34",
   "source_name": "KYEnvPBL",
-  "updated_at": "2026-12-02T04:04:38-05:00",
+  "updated_at": "2026-12-03T04:04:30-05:00",
   "new_window_days": 30,
   "total_establishments": 3484,
-  "active_establishments": 2604,
-  "inactive_historical_establishments": 880,
-  "total_inspections": 18367,
+  "active_establishments": 2603,
+  "inactive_historical_establishments": 881,
+  "total_inspections": 18395,
   "new_establishments": 251,
-  "establishments_with_new_inspections": 426,
-  "new_inspection_records_discovered_this_run": 54,
+  "establishments_with_new_inspections": 444,
+  "new_inspection_records_discovered_this_run": 60,
   "latest_file": "inspection_data-current.json",
   "categories": [
     {
@@ -107,7 +107,7 @@
     {
       "name": "Recreation & Clubs",
       "file": "categories/recreation-and-clubs.json",
-      "count": 30
+      "count": 29
     },
     {
       "name": "Restaurants",
@@ -122,7 +122,7 @@
     {
       "name": "Schools & Universities",
       "file": "categories/schools-and-universities.json",
-      "count": 160
+      "count": 161
     },
     {
       "name": "Specialty Food & Markets",
@@ -139,15 +139,15 @@
   "classification_summary_file": "classification_summary.json",
   "schema_version": 3,
   "dataset": "EatLex Fayette County Inspections",
-  "dataset_version": "5ec884e3f86cec0bc2407ef0193de40e6689e39fd00fe8da1e1784af83a8d646",
+  "dataset_version": "f117446e4b32318684e7d162b010c7314b9c03de39e792d6f716f7f4638d33c1",
   "data_file": "inspection_data-current.json",
-  "data_sha256": "6f515956ebe186a80ff1513ec45ea9aed2971539135b59b173812403310494f1",
-  "data_size_bytes": 13678072,
+  "data_sha256": "292ec9db34a4131844b4842403c55369a0ff1803332ac6e5b062d04a55224ca4",
+  "data_size_bytes": 13690908,
   "changes_file": "changes.json",
-  "changes_sha256": "d2f314adeb5d3256adc4d1dec3583ea8ef61c2adc7cf7fa98e736abcab4e8765",
-  "changes_size_bytes": 12376127,
-  "changes_base_dataset_version": "80dc3d513e4633715e3706c4ef53a63ba2cf085e58f1be1057fe3717b63f9fdd",
-  "changes_establishment_count": 2615,
+  "changes_sha256": "95f2c1868d03a74fe6872ff4390e28ffb2dde56f6d9a2706241757188bfeaa1a",
+  "changes_size_bytes": 12370504,
+  "changes_base_dataset_version": "5ec884e3f86cec0bc2407ef0193de40e6689e39fd00fe8da1e1784af83a8d646",
+  "changes_establishment_count": 2610,
   "deleted_establishment_count": 0,
   "full_refresh_required": false,
   "record_format": "nested_establishments_with_inspections"
