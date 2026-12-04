@@ -389,7 +389,7 @@
     "name": "CHA & CHI",
     "address": "867 S BROADWAY #130",
     "is_active": true,
-    "current_score": 100,
+    "current_score": 94,
     "proposed_primary_category": "Retail Food & Vending",
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
@@ -455,7 +455,7 @@
     "name": "COLES 735 MAIN",
     "address": "735 EAST MAIN STREET",
     "is_active": true,
-    "current_score": 95,
+    "current_score": 93,
     "proposed_primary_category": "Retail Food & Vending",
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
@@ -499,11 +499,11 @@
     "name": "DELICIOUS BITE",
     "address": "1222 SOUTH BROADWAY",
     "is_active": true,
-    "current_score": null,
-    "proposed_primary_category": "Other / Needs Review",
-    "proposed_establishment_type": "Unknown",
-    "confidence": 0.2,
-    "reason": "no reliable deterministic classification"
+    "current_score": 99,
+    "proposed_primary_category": "Retail Food & Vending",
+    "proposed_establishment_type": "Food / Retail Permit",
+    "confidence": 0.55,
+    "reason": "food inspection history without a reliable business-type cue"
   },
   {
     "id": "est_bec1799040149f9098cff024",
@@ -603,17 +603,6 @@
     "proposed_establishment_type": "Unknown",
     "confidence": 0.2,
     "reason": "no reliable deterministic classification"
-  },
-  {
-    "id": "est_c45582d1d739ceaf3686452e",
-    "name": "EVERMERE EVENTS",
-    "address": "735 EAST MAIN STREET",
-    "is_active": true,
-    "current_score": 98,
-    "proposed_primary_category": "Retail Food & Vending",
-    "proposed_establishment_type": "Food / Retail Permit",
-    "confidence": 0.55,
-    "reason": "food inspection history without a reliable business-type cue"
   },
   {
     "id": "est_ddfc558b50661a3bbfefbed2",
@@ -1848,6 +1837,17 @@
     "reason": "no reliable deterministic classification"
   },
   {
+    "id": "est_3878fc57434e38563883f7bb",
+    "name": "SO PRETTY IT HURTS",
+    "address": "185 PASADENA DRIVE, SUITE 235",
+    "is_active": true,
+    "current_score": 100,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
+  },
+  {
     "id": "est_6b6b169fbea6b42ff0d8d439",
     "name": "SOUND BITES FOOD SERVICE",
     "address": "144 N. BROADWAY",
@@ -1951,7 +1951,7 @@
     "name": "TAKO'N MADRES",
     "address": "2005 VERSAILLES RD",
     "is_active": true,
-    "current_score": 92,
+    "current_score": 97,
     "proposed_primary_category": "Retail Food & Vending",
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
@@ -2079,17 +2079,6 @@
     "reason": "food inspection history without a reliable business-type cue"
   },
   {
-    "id": "est_6b17b2fddcf31627f2a928e5",
-    "name": "THE PRIME OVINE",
-    "address": "208 THOMPSON ROAD",
-    "is_active": true,
-    "current_score": null,
-    "proposed_primary_category": "Other / Needs Review",
-    "proposed_establishment_type": "Unknown",
-    "confidence": 0.2,
-    "reason": "no reliable deterministic classification"
-  },
-  {
     "id": "est_cdcb6c19a9ec609ac638c487",
     "name": "THE SIRE",
     "address": "120 W. 2ND ST",
@@ -2182,11 +2171,11 @@
     "name": "TIMMY TWO TIMES",
     "address": "3330 PARTNER PL SUITE 114",
     "is_active": true,
-    "current_score": null,
-    "proposed_primary_category": "Other / Needs Review",
-    "proposed_establishment_type": "Unknown",
-    "confidence": 0.2,
-    "reason": "no reliable deterministic classification"
+    "current_score": 99,
+    "proposed_primary_category": "Retail Food & Vending",
+    "proposed_establishment_type": "Food / Retail Permit",
+    "confidence": 0.55,
+    "reason": "food inspection history without a reliable business-type cue"
   },
   {
     "id": "est_ef600c97a6ba8567223abb19",
@@ -3800,6 +3789,17 @@
     "address": "32 1101 RUSSELL CAVE RD",
     "is_active": false,
     "current_score": 100,
+    "proposed_primary_category": "Retail Food & Vending",
+    "proposed_establishment_type": "Food / Retail Permit",
+    "confidence": 0.55,
+    "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
+    "id": "est_c45582d1d739ceaf3686452e",
+    "name": "EVERMERE EVENTS",
+    "address": "735 EAST MAIN STREET",
+    "is_active": false,
+    "current_score": 98,
     "proposed_primary_category": "Retail Food & Vending",
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
@@ -6422,6 +6422,17 @@
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
     "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
+    "id": "est_6b17b2fddcf31627f2a928e5",
+    "name": "THE PRIME OVINE",
+    "address": "208 THOMPSON ROAD",
+    "is_active": false,
+    "current_score": null,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
   },
   {
     "id": "est_2c875015438b1283c0c4f3d0",
