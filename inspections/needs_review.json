@@ -477,7 +477,7 @@
     "name": "DARK ARTS WHISKEY HOUSE, LLC",
     "address": "1170 MANCHESTER STREET SUITE 190",
     "is_active": true,
-    "current_score": 98,
+    "current_score": 95,
     "proposed_primary_category": "Retail Food & Vending",
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
@@ -664,7 +664,7 @@
     "name": "FIREGATE99, LLC DBA DISTRICT 7 SOCIAL",
     "address": "1170 MANCHESTER ST #160",
     "is_active": true,
-    "current_score": 97,
+    "current_score": 95,
     "proposed_primary_category": "Retail Food & Vending",
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
@@ -1210,17 +1210,6 @@
     "reason": "food inspection history without a reliable business-type cue"
   },
   {
-    "id": "est_2f1acb83158068fb6db1d9d2",
-    "name": "MADE BY ASHLEY LLC",
-    "address": "1045 GEORGETOWN ROAD SUITE A3",
-    "is_active": true,
-    "current_score": 100,
-    "proposed_primary_category": "Other / Needs Review",
-    "proposed_establishment_type": "Unknown",
-    "confidence": 0.2,
-    "reason": "no reliable deterministic classification"
-  },
-  {
     "id": "est_2a651cd3363ac0c227d67919",
     "name": "MAJOR DUKES SERVICES, INC",
     "address": "3438 CHESTNUT HILL LN.",
@@ -1401,11 +1390,11 @@
     "name": "NEPALI BAZAAR LLC",
     "address": "157 E REYNOLDS ROAD SUITE B",
     "is_active": true,
-    "current_score": null,
-    "proposed_primary_category": "Other / Needs Review",
-    "proposed_establishment_type": "Unknown",
-    "confidence": 0.2,
-    "reason": "no reliable deterministic classification"
+    "current_score": 96,
+    "proposed_primary_category": "Retail Food & Vending",
+    "proposed_establishment_type": "Food / Retail Permit",
+    "confidence": 0.55,
+    "reason": "food inspection history without a reliable business-type cue"
   },
   {
     "id": "est_7393a4ef94207ad95a1ec20a",
@@ -2453,6 +2442,17 @@
     "reason": "no reliable deterministic classification"
   },
   {
+    "id": "est_8c02a48c17a61cd665276471",
+    "name": "VELVET LEAF TEA CO",
+    "address": "381 LUICILLE DRIVE",
+    "is_active": true,
+    "current_score": null,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
+  },
+  {
     "id": "est_d688828506d23b90c51ed6e5",
     "name": "VENTUCKY FOOD LLC",
     "address": "3349 PRAYTON PLACE",
@@ -2490,7 +2490,7 @@
     "name": "WAKANDA CITY",
     "address": "161 E REYNOLDS ROAD",
     "is_active": true,
-    "current_score": 94,
+    "current_score": 100,
     "proposed_primary_category": "Retail Food & Vending",
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
@@ -3591,6 +3591,17 @@
     "address": "503 S. UPPER STREET",
     "is_active": false,
     "current_score": 99,
+    "proposed_primary_category": "Retail Food & Vending",
+    "proposed_establishment_type": "Food / Retail Permit",
+    "confidence": 0.55,
+    "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
+    "id": "est_3fd64cc35388fdabddc15adf",
+    "name": "DELICIOUS BITE",
+    "address": "1999 SPRING STATION DR",
+    "is_active": false,
+    "current_score": 91,
     "proposed_primary_category": "Retail Food & Vending",
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
@@ -5148,6 +5159,17 @@
     "reason": "food inspection history without a reliable business-type cue"
   },
   {
+    "id": "est_2f1acb83158068fb6db1d9d2",
+    "name": "MADE BY ASHLEY LLC",
+    "address": "1045 GEORGETOWN ROAD SUITE A3",
+    "is_active": false,
+    "current_score": 100,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
+  },
+  {
     "id": "est_4c137aad351f7bad470f666e",
     "name": "MAMA'S SWEET PRESERVES",
     "address": "101 W LOUDON AVE SUITE 138-140",
@@ -5824,6 +5846,17 @@
     "address": "#494 1301 WINCHESTER RD. SUITE 181",
     "is_active": false,
     "current_score": 97,
+    "proposed_primary_category": "Retail Food & Vending",
+    "proposed_establishment_type": "Food / Retail Permit",
+    "confidence": 0.55,
+    "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
+    "id": "est_221f01451b60ad30dad01bbb",
+    "name": "SA ROSEBUD",
+    "address": "444 GLEN ARVIN AVE",
+    "is_active": false,
+    "current_score": 99,
     "proposed_primary_category": "Retail Food & Vending",
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
