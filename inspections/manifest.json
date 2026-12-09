@@ -3,15 +3,15 @@
   "county_code": 34,
   "source": "https://public.cdpehs.com/KYEnvPBL/VW_PUBLIC_EST_INSP/ShowVW_PUBLIC_EST_INSPTable.aspx?COUNTY=34",
   "source_name": "KYEnvPBL",
-  "updated_at": "2026-12-08T04:04:34-05:00",
+  "updated_at": "2026-12-09T04:04:32-05:00",
   "new_window_days": 30,
-  "total_establishments": 3485,
-  "active_establishments": 2592,
-  "inactive_historical_establishments": 893,
-  "total_inspections": 18471,
-  "new_establishments": 247,
-  "establishments_with_new_inspections": 436,
-  "new_inspection_records_discovered_this_run": 52,
+  "total_establishments": 3487,
+  "active_establishments": 2593,
+  "inactive_historical_establishments": 894,
+  "total_inspections": 18492,
+  "new_establishments": 249,
+  "establishments_with_new_inspections": 423,
+  "new_inspection_records_discovered_this_run": 53,
   "latest_file": "inspection_data-current.json",
   "categories": [
     {
@@ -82,7 +82,7 @@
     {
       "name": "Grocery & Supermarkets",
       "file": "categories/grocery-and-supermarkets.json",
-      "count": 122
+      "count": 124
     },
     {
       "name": "Healthcare & Senior Living",
@@ -97,7 +97,7 @@
     {
       "name": "Other / Needs Review",
       "file": "categories/other-needs-review.json",
-      "count": 115
+      "count": 114
     },
     {
       "name": "Pools & Aquatics",
@@ -117,7 +117,7 @@
     {
       "name": "Retail Food & Vending",
       "file": "categories/retail-food-and-vending.json",
-      "count": 514
+      "count": 515
     },
     {
       "name": "Schools & Universities",
@@ -139,15 +139,15 @@
   "classification_summary_file": "classification_summary.json",
   "schema_version": 3,
   "dataset": "EatLex Fayette County Inspections",
-  "dataset_version": "2d4b684290ffb5b51083daa438b1e73300ea97edc0c8411b3a65d7034050700e",
+  "dataset_version": "f3778a6bb382583afa80b11d290e7c6cb07e263d7fcf2d0f3d14b65607e4f4e2",
   "data_file": "inspection_data-current.json",
-  "data_sha256": "e69f1ef68474594de520329cc7e4d5af6612b3ad1802d23d378fcce2f68f701c",
-  "data_size_bytes": 13727734,
+  "data_sha256": "377881476fecfded7d8cd37141c8a5dda18b13f4cdb7984bea5a912bae1f0f2c",
+  "data_size_bytes": 13739525,
   "changes_file": "changes.json",
-  "changes_sha256": "f46b517616113ef3d0dcbae0f9b05387c5973d3bd0403e307aa4c0b799812c08",
-  "changes_size_bytes": 12395624,
-  "changes_base_dataset_version": "e89de3ab4965639b7b3762c729763697b7b50b88603556f093e6e2d7bd5605e5",
-  "changes_establishment_count": 2604,
+  "changes_sha256": "f9a85a2581feeb8889173844f01b2c9adc3ba567e16a65d0a4eb021ed51bcada",
+  "changes_size_bytes": 12384771,
+  "changes_base_dataset_version": "2d4b684290ffb5b51083daa438b1e73300ea97edc0c8411b3a65d7034050700e",
+  "changes_establishment_count": 2600,
   "deleted_establishment_count": 0,
   "full_refresh_required": false,
   "record_format": "nested_establishments_with_inspections"
