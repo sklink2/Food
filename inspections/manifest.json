@@ -3,15 +3,15 @@
   "county_code": 34,
   "source": "https://public.cdpehs.com/KYEnvPBL/VW_PUBLIC_EST_INSP/ShowVW_PUBLIC_EST_INSPTable.aspx?COUNTY=34",
   "source_name": "KYEnvPBL",
-  "updated_at": "2026-12-10T04:04:30-05:00",
+  "updated_at": "2026-12-11T04:04:27-05:00",
   "new_window_days": 30,
-  "total_establishments": 3488,
+  "total_establishments": 3489,
   "active_establishments": 2595,
-  "inactive_historical_establishments": 893,
-  "total_inspections": 18513,
-  "new_establishments": 247,
-  "establishments_with_new_inspections": 408,
-  "new_inspection_records_discovered_this_run": 53,
+  "inactive_historical_establishments": 894,
+  "total_inspections": 18539,
+  "new_establishments": 246,
+  "establishments_with_new_inspections": 410,
+  "new_inspection_records_discovered_this_run": 58,
   "latest_file": "inspection_data-current.json",
   "categories": [
     {
@@ -27,7 +27,7 @@
     {
       "name": "Body Art & Personal Services",
       "file": "categories/body-art-and-personal-services.json",
-      "count": 58
+      "count": 59
     },
     {
       "name": "Breweries & Distilleries",
@@ -92,7 +92,7 @@
     {
       "name": "Hotels & Lodging",
       "file": "categories/hotels-and-lodging.json",
-      "count": 130
+      "count": 129
     },
     {
       "name": "Other / Needs Review",
@@ -102,7 +102,7 @@
     {
       "name": "Pools & Aquatics",
       "file": "categories/pools-and-aquatics.json",
-      "count": 296
+      "count": 297
     },
     {
       "name": "Recreation & Clubs",
@@ -112,12 +112,12 @@
     {
       "name": "Restaurants",
       "file": "categories/restaurants.json",
-      "count": 983
+      "count": 982
     },
     {
       "name": "Retail Food & Vending",
       "file": "categories/retail-food-and-vending.json",
-      "count": 515
+      "count": 516
     },
     {
       "name": "Schools & Universities",
@@ -131,7 +131,7 @@
     }
   ],
   "classification_version": 17,
-  "classification_needs_review": 629,
+  "classification_needs_review": 630,
   "classification_data_quality_anomalies": 39,
   "apple_classification_calls": 0,
   "apple_classification_matches": 0,
@@ -139,15 +139,15 @@
   "classification_summary_file": "classification_summary.json",
   "schema_version": 3,
   "dataset": "EatLex Fayette County Inspections",
-  "dataset_version": "c8e1269d7fee5bf74cc77eadb454e6c3bc41983f369a13fd0c0f94142668c4db",
+  "dataset_version": "7bcde5e52f0f444ef2bdfb5f3fbf453de1a61ffac274885fc02586c8f7fcfb20",
   "data_file": "inspection_data-current.json",
-  "data_sha256": "e4714f9f3436f76ee63722fecd9b06d38dfe69794377484b5fcc524bc2acfab6",
-  "data_size_bytes": 13751678,
+  "data_sha256": "2a9d382498c8d5c6cf60ecc10caf7b50422d6add744ce8df7e82e9dbeaaa7441",
+  "data_size_bytes": 13768178,
   "changes_file": "changes.json",
-  "changes_sha256": "37a018b1d1b9990721dd2a3418af3f1ce50ec6d5e49189749e08c389626e7a0a",
-  "changes_size_bytes": 12398777,
-  "changes_base_dataset_version": "f3778a6bb382583afa80b11d290e7c6cb07e263d7fcf2d0f3d14b65607e4f4e2",
-  "changes_establishment_count": 2602,
+  "changes_sha256": "b229f9dded7ded8234182f3b7600a53662ea0f132923f15d5d3de05d1f85428f",
+  "changes_size_bytes": 12421274,
+  "changes_base_dataset_version": "c8e1269d7fee5bf74cc77eadb454e6c3bc41983f369a13fd0c0f94142668c4db",
+  "changes_establishment_count": 2604,
   "deleted_establishment_count": 0,
   "full_refresh_required": false,
   "record_format": "nested_establishments_with_inspections"
