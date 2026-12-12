@@ -759,17 +759,6 @@
     "reason": "food inspection history without a reliable business-type cue"
   },
   {
-    "id": "est_ac991c9f209f5eb659483b12",
-    "name": "GOURMET GRAZIN",
-    "address": "101 W LOUDON AVE",
-    "is_active": true,
-    "current_score": 100,
-    "proposed_primary_category": "Other / Needs Review",
-    "proposed_establishment_type": "Unknown",
-    "confidence": 0.2,
-    "reason": "no reliable deterministic classification"
-  },
-  {
     "id": "est_5fae515ccfa5c876986820eb",
     "name": "GOURMET GRAZIN",
     "address": "1045 GEORGETOWN RD SUITE A",
@@ -1236,7 +1225,7 @@
     "name": "MAZUNTE BODEGA",
     "address": "903 MANCHESTER ST. STES 150",
     "is_active": true,
-    "current_score": 100,
+    "current_score": 91,
     "proposed_primary_category": "Retail Food & Vending",
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
@@ -1417,17 +1406,6 @@
     "proposed_establishment_type": "Unknown",
     "confidence": 0.2,
     "reason": "no reliable deterministic classification"
-  },
-  {
-    "id": "est_03f5d90d89cd0a3b81d0d4aa",
-    "name": "NORMAN LANE ROD",
-    "address": "2304 NORMAN LANE",
-    "is_active": true,
-    "current_score": 99,
-    "proposed_primary_category": "Retail Food & Vending",
-    "proposed_establishment_type": "Food / Retail Permit",
-    "confidence": 0.55,
-    "reason": "food inspection history without a reliable business-type cue"
   },
   {
     "id": "est_8afdf6641fd83d9f6d6baa2b",
@@ -1918,11 +1896,11 @@
     "name": "SWING THE GREEN",
     "address": "2644 RICHMOND ROAD SUITE 120",
     "is_active": true,
-    "current_score": null,
-    "proposed_primary_category": "Other / Needs Review",
-    "proposed_establishment_type": "Unknown",
-    "confidence": 0.2,
-    "reason": "no reliable deterministic classification"
+    "current_score": 99,
+    "proposed_primary_category": "Retail Food & Vending",
+    "proposed_establishment_type": "Food / Retail Permit",
+    "confidence": 0.55,
+    "reason": "food inspection history without a reliable business-type cue"
   },
   {
     "id": "est_95e28bbbf9393f3d05ecb26f",
@@ -2044,17 +2022,6 @@
     "proposed_establishment_type": "Unknown",
     "confidence": 0.2,
     "reason": "no reliable deterministic classification"
-  },
-  {
-    "id": "est_defbc7f05fdc0051a1fd3d6e",
-    "name": "THE PEACH COBBLER FACTORY",
-    "address": "561 SOUTH BROADWAY UNIT 145",
-    "is_active": true,
-    "current_score": 99,
-    "proposed_primary_category": "Retail Food & Vending",
-    "proposed_establishment_type": "Food / Retail Permit",
-    "confidence": 0.55,
-    "reason": "food inspection history without a reliable business-type cue"
   },
   {
     "id": "est_cdcb6c19a9ec609ac638c487",
@@ -4136,6 +4103,17 @@
     "reason": "food inspection history without a reliable business-type cue"
   },
   {
+    "id": "est_ac991c9f209f5eb659483b12",
+    "name": "GOURMET GRAZIN",
+    "address": "101 W LOUDON AVE",
+    "is_active": false,
+    "current_score": 100,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
+  },
+  {
     "id": "est_03979417d1e327e6cdac0a01",
     "name": "GRAND RESERVE",
     "address": "903 MANCHESTER ST #190",
@@ -5478,6 +5456,17 @@
     "reason": "food inspection history without a reliable business-type cue"
   },
   {
+    "id": "est_03f5d90d89cd0a3b81d0d4aa",
+    "name": "NORMAN LANE ROD",
+    "address": "2304 NORMAN LANE",
+    "is_active": false,
+    "current_score": 99,
+    "proposed_primary_category": "Retail Food & Vending",
+    "proposed_establishment_type": "Food / Retail Permit",
+    "confidence": 0.55,
+    "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
     "id": "est_bca212cf3ea2a4843fbb7d45",
     "name": "NORTH BROADWAY ENTERPRISES INC",
     "address": "2115 N BROADWAY",
@@ -6451,6 +6440,17 @@
     "address": "1ST FLOOR",
     "is_active": false,
     "current_score": 100,
+    "proposed_primary_category": "Retail Food & Vending",
+    "proposed_establishment_type": "Food / Retail Permit",
+    "confidence": 0.55,
+    "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
+    "id": "est_defbc7f05fdc0051a1fd3d6e",
+    "name": "THE PEACH COBBLER FACTORY",
+    "address": "561 SOUTH BROADWAY UNIT 145",
+    "is_active": false,
+    "current_score": 99,
     "proposed_primary_category": "Retail Food & Vending",
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
