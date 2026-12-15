@@ -440,11 +440,11 @@
     "reason": "food inspection history without a reliable business-type cue"
   },
   {
-    "id": "est_a1508a6b2e62be0ad6900f49",
-    "name": "CLAIRE'S STORE #5353",
-    "address": "3401 NICHOLASVILLE RD, #G176",
+    "id": "est_c069426017263c5501bc1eea",
+    "name": "CLAIRES #5353",
+    "address": "3429 NICHOLASVILLE ROAD #G-176",
     "is_active": true,
-    "current_score": 100,
+    "current_score": null,
     "proposed_primary_category": "Other / Needs Review",
     "proposed_establishment_type": "Unknown",
     "confidence": 0.2,
@@ -1364,6 +1364,17 @@
     "reason": "food inspection history without a reliable business-type cue"
   },
   {
+    "id": "est_4473b18702fcc4ca14f34c91",
+    "name": "MS JANIE",
+    "address": "1062 MEADOW LANE",
+    "is_active": true,
+    "current_score": null,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
+  },
+  {
     "id": "est_b4ff8b23e611a6c1c0ac03a7",
     "name": "NACHO STAND",
     "address": "207 LEGENDS LANE",
@@ -2138,7 +2149,7 @@
     "name": "TLAYUDERIA OAXAQUENA LLC",
     "address": "1040 CROSS KEYS DR #6",
     "is_active": true,
-    "current_score": 97,
+    "current_score": 99,
     "proposed_primary_category": "Retail Food & Vending",
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
@@ -3448,6 +3459,17 @@
     "address": "175 ABERDINE WAY",
     "is_active": false,
     "current_score": null,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
+  },
+  {
+    "id": "est_a1508a6b2e62be0ad6900f49",
+    "name": "CLAIRE'S STORE #5353",
+    "address": "3401 NICHOLASVILLE RD, #G176",
+    "is_active": false,
+    "current_score": 100,
     "proposed_primary_category": "Other / Needs Review",
     "proposed_establishment_type": "Unknown",
     "confidence": 0.2,
