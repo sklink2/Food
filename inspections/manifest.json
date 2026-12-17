@@ -3,21 +3,21 @@
   "county_code": 34,
   "source": "https://public.cdpehs.com/KYEnvPBL/VW_PUBLIC_EST_INSP/ShowVW_PUBLIC_EST_INSPTable.aspx?COUNTY=34",
   "source_name": "KYEnvPBL",
-  "updated_at": "2026-12-16T04:04:25-05:00",
+  "updated_at": "2026-12-17T04:04:23-05:00",
   "new_window_days": 30,
-  "total_establishments": 3492,
+  "total_establishments": 3496,
   "active_establishments": 2589,
-  "inactive_historical_establishments": 903,
-  "total_inspections": 18597,
-  "new_establishments": 246,
-  "establishments_with_new_inspections": 365,
-  "new_inspection_records_discovered_this_run": 48,
+  "inactive_historical_establishments": 907,
+  "total_inspections": 18609,
+  "new_establishments": 249,
+  "establishments_with_new_inspections": 343,
+  "new_inspection_records_discovered_this_run": 44,
   "latest_file": "inspection_data-current.json",
   "categories": [
     {
       "name": "Bakery & Desserts",
       "file": "categories/bakery-and-desserts.json",
-      "count": 67
+      "count": 68
     },
     {
       "name": "Bars & Nightlife",
@@ -72,7 +72,7 @@
     {
       "name": "Fast Food & Fast Casual",
       "file": "categories/fast-food-and-fast-casual.json",
-      "count": 249
+      "count": 250
     },
     {
       "name": "Food Trucks & Mobile",
@@ -92,7 +92,7 @@
     {
       "name": "Hotels & Lodging",
       "file": "categories/hotels-and-lodging.json",
-      "count": 130
+      "count": 131
     },
     {
       "name": "Other / Needs Review",
@@ -102,7 +102,7 @@
     {
       "name": "Pools & Aquatics",
       "file": "categories/pools-and-aquatics.json",
-      "count": 296
+      "count": 295
     },
     {
       "name": "Recreation & Clubs",
@@ -112,7 +112,7 @@
     {
       "name": "Restaurants",
       "file": "categories/restaurants.json",
-      "count": 982
+      "count": 984
     },
     {
       "name": "Retail Food & Vending",
@@ -139,15 +139,15 @@
   "classification_summary_file": "classification_summary.json",
   "schema_version": 3,
   "dataset": "EatLex Fayette County Inspections",
-  "dataset_version": "ea973a9bf941ab5ab84d583ff0f7044f0ebc74251100d9bea63e731b0d15e646",
+  "dataset_version": "11cf3898f37754706f95e1676faad75d97ba77ee3636fceb42a39fccdaf5710a",
   "data_file": "inspection_data-current.json",
-  "data_sha256": "8ca6f72405ff865c6444d435876176267ff1f2caf6d511f86ad3b58dcbd86aa7",
-  "data_size_bytes": 13799525,
+  "data_sha256": "b01b1167044ade19141e4f3586a3170a34242c5247555adf17869c5eedb4d997",
+  "data_size_bytes": 13808308,
   "changes_file": "changes.json",
-  "changes_sha256": "10c1b095605e01fe8ae1c9ba055baec50ef5f19e2e57b06cf130c925db17abd8",
-  "changes_size_bytes": 12419817,
-  "changes_base_dataset_version": "eaed94305e6fd4a05cae67b0bbf4b487299cedadfa42da4fa5842cfaa3bcd826",
-  "changes_establishment_count": 2596,
+  "changes_sha256": "0f01b2d5771c71e11a6ae858252d222a8395d530aea00dd9c7588fc8363edf99",
+  "changes_size_bytes": 12447321,
+  "changes_base_dataset_version": "ea973a9bf941ab5ab84d583ff0f7044f0ebc74251100d9bea63e731b0d15e646",
+  "changes_establishment_count": 2604,
   "deleted_establishment_count": 0,
   "full_refresh_required": false,
   "record_format": "nested_establishments_with_inspections"
