@@ -3,15 +3,15 @@
   "county_code": 34,
   "source": "https://public.cdpehs.com/KYEnvPBL/VW_PUBLIC_EST_INSP/ShowVW_PUBLIC_EST_INSPTable.aspx?COUNTY=34",
   "source_name": "KYEnvPBL",
-  "updated_at": "2026-12-17T04:04:23-05:00",
+  "updated_at": "2026-12-18T04:04:25-05:00",
   "new_window_days": 30,
-  "total_establishments": 3496,
-  "active_establishments": 2589,
-  "inactive_historical_establishments": 907,
-  "total_inspections": 18609,
-  "new_establishments": 249,
-  "establishments_with_new_inspections": 343,
-  "new_inspection_records_discovered_this_run": 44,
+  "total_establishments": 3497,
+  "active_establishments": 2587,
+  "inactive_historical_establishments": 910,
+  "total_inspections": 18623,
+  "new_establishments": 250,
+  "establishments_with_new_inspections": 325,
+  "new_inspection_records_discovered_this_run": 46,
   "latest_file": "inspection_data-current.json",
   "categories": [
     {
@@ -77,7 +77,7 @@
     {
       "name": "Food Trucks & Mobile",
       "file": "categories/food-trucks-and-mobile.json",
-      "count": 84
+      "count": 85
     },
     {
       "name": "Grocery & Supermarkets",
@@ -112,12 +112,12 @@
     {
       "name": "Restaurants",
       "file": "categories/restaurants.json",
-      "count": 984
+      "count": 982
     },
     {
       "name": "Retail Food & Vending",
       "file": "categories/retail-food-and-vending.json",
-      "count": 517
+      "count": 519
     },
     {
       "name": "Schools & Universities",
@@ -131,7 +131,7 @@
     }
   ],
   "classification_version": 17,
-  "classification_needs_review": 632,
+  "classification_needs_review": 634,
   "classification_data_quality_anomalies": 40,
   "apple_classification_calls": 0,
   "apple_classification_matches": 0,
@@ -139,16 +139,16 @@
   "classification_summary_file": "classification_summary.json",
   "schema_version": 3,
   "dataset": "EatLex Fayette County Inspections",
-  "dataset_version": "11cf3898f37754706f95e1676faad75d97ba77ee3636fceb42a39fccdaf5710a",
+  "dataset_version": "9f112a5ab4d47338f867e5cb3515ec374680cb1b1a618824c1f09973ebdc85bc",
   "data_file": "inspection_data-current.json",
-  "data_sha256": "b01b1167044ade19141e4f3586a3170a34242c5247555adf17869c5eedb4d997",
-  "data_size_bytes": 13808308,
+  "data_sha256": "78a01aabdc9b9d9c3b40b09081a57ea181dab2037ace9f877fda05d8daea18ea",
+  "data_size_bytes": 13820767,
   "changes_file": "changes.json",
-  "changes_sha256": "0f01b2d5771c71e11a6ae858252d222a8395d530aea00dd9c7588fc8363edf99",
-  "changes_size_bytes": 12447321,
-  "changes_base_dataset_version": "ea973a9bf941ab5ab84d583ff0f7044f0ebc74251100d9bea63e731b0d15e646",
-  "changes_establishment_count": 2604,
-  "deleted_establishment_count": 0,
+  "changes_sha256": "0323a9a16ace0a771441ad616ec8892d99064e7f6975673c8e7d512f6888e727",
+  "changes_size_bytes": 12420509,
+  "changes_base_dataset_version": "11cf3898f37754706f95e1676faad75d97ba77ee3636fceb42a39fccdaf5710a",
+  "changes_establishment_count": 2596,
+  "deleted_establishment_count": 1,
   "full_refresh_required": false,
   "record_format": "nested_establishments_with_inspections"
 }
