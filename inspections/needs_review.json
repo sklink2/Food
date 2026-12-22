@@ -35,7 +35,7 @@
   {
     "id": "est_157795ac9cb9594a850cc0ab",
     "name": "ARLE GLAM GLOW",
-    "address": "2870 RICHMOND ROAD SUITE 130 UNIT 506",
+    "address": "2870 RICHMOND ROAD SUITE 130",
     "is_active": true,
     "current_score": 92,
     "proposed_primary_category": "Other / Needs Review",
@@ -2002,6 +2002,17 @@
     "reason": "food inspection history without a reliable business-type cue"
   },
   {
+    "id": "est_ae6634b70e68af33c4ece46b",
+    "name": "THE KOVE",
+    "address": "1757 ALEXANDRIA DRIVE",
+    "is_active": true,
+    "current_score": null,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
+  },
+  {
     "id": "est_94a92fceb2b7a790c5642eec",
     "name": "THE LEAKY MOMMA",
     "address": "468 SOUTHLAND DRIVE",
@@ -2211,6 +2222,17 @@
     "reason": "no reliable deterministic classification"
   },
   {
+    "id": "est_3cb426681353d4899a7e2f32",
+    "name": "UK-AMAZON JWO",
+    "address": "160 AVENUE OF CHAMPIONS",
+    "is_active": true,
+    "current_score": null,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
+  },
+  {
     "id": "est_3e3a93216896ed745c86024a",
     "name": "UK-AUNTIE ANNES",
     "address": "160 AVENUE OF CHAMPIONS SUITE A273",
@@ -2264,17 +2286,6 @@
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
     "reason": "food inspection history without a reliable business-type cue"
-  },
-  {
-    "id": "est_21bc00c21dade19abc91c7ae",
-    "name": "UK-JWO",
-    "address": "160 AVENUE OF CHAMPIONS",
-    "is_active": true,
-    "current_score": 100,
-    "proposed_primary_category": "Other / Needs Review",
-    "proposed_establishment_type": "Unknown",
-    "confidence": 0.2,
-    "reason": "no reliable deterministic classification"
   },
   {
     "id": "est_8c8853636c01aec2f6116678",
@@ -6741,6 +6752,17 @@
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
     "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
+    "id": "est_21bc00c21dade19abc91c7ae",
+    "name": "UK-JWO",
+    "address": "160 AVENUE OF CHAMPIONS",
+    "is_active": false,
+    "current_score": 100,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
   },
   {
     "id": "est_aa9c32c0ebca6f29553ec706",
