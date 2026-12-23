@@ -825,17 +825,6 @@
     "reason": "no reliable deterministic classification"
   },
   {
-    "id": "est_18268986109c52cac20a4d63",
-    "name": "HAPPY HOBBIT HOLE",
-    "address": "113 HOOPER STATION ROAD",
-    "is_active": true,
-    "current_score": null,
-    "proposed_primary_category": "Other / Needs Review",
-    "proposed_establishment_type": "Unknown",
-    "confidence": 0.2,
-    "reason": "no reliable deterministic classification"
-  },
-  {
     "id": "est_ea0566dea951dba819792e06",
     "name": "HARTLAND PARK HEALTH AND REHABILITATION LLC",
     "address": "1500 TRENT BLVD",
@@ -1357,11 +1346,11 @@
     "name": "MS JANIE",
     "address": "1062 MEADOW LANE",
     "is_active": true,
-    "current_score": null,
-    "proposed_primary_category": "Other / Needs Review",
-    "proposed_establishment_type": "Unknown",
-    "confidence": 0.2,
-    "reason": "no reliable deterministic classification"
+    "current_score": 87,
+    "proposed_primary_category": "Retail Food & Vending",
+    "proposed_establishment_type": "Food / Retail Permit",
+    "confidence": 0.55,
+    "reason": "food inspection history without a reliable business-type cue"
   },
   {
     "id": "est_b4ff8b23e611a6c1c0ac03a7",
@@ -2156,17 +2145,6 @@
     "reason": "food inspection history without a reliable business-type cue"
   },
   {
-    "id": "est_5f175858f2ed1a4f5d1d552b",
-    "name": "TOASTIES 2",
-    "address": "610 E. HIGH ST.",
-    "is_active": true,
-    "current_score": 100,
-    "proposed_primary_category": "Other / Needs Review",
-    "proposed_establishment_type": "Unknown",
-    "confidence": 0.2,
-    "reason": "no reliable deterministic classification"
-  },
-  {
     "id": "est_90e94439bef6a30ce012cc62",
     "name": "TQUERIA LAGUNA",
     "address": "872 ESCONDIDA ROAD",
@@ -2330,6 +2308,17 @@
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
     "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
+    "id": "est_8cbddfc005edf453bd177aae",
+    "name": "UK-SHAKE SMART",
+    "address": "1310 NICHOLASVILLE ROAD",
+    "is_active": true,
+    "current_score": null,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
   },
   {
     "id": "est_2f1c4bb269270ecd488cb88b",
@@ -4200,6 +4189,17 @@
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
     "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
+    "id": "est_18268986109c52cac20a4d63",
+    "name": "HAPPY HOBBIT HOLE",
+    "address": "113 HOOPER STATION ROAD",
+    "is_active": false,
+    "current_score": null,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
   },
   {
     "id": "est_7ba1c05d2420c7c93b00a420",
@@ -6215,6 +6215,17 @@
     "reason": "food inspection history without a reliable business-type cue"
   },
   {
+    "id": "est_ab74966178cddb2ec3ac731e",
+    "name": "SWARTZ SWEET TOOTH FAIRY, LLC",
+    "address": "2208 CHYLEEN DR.",
+    "is_active": false,
+    "current_score": 100,
+    "proposed_primary_category": "Retail Food & Vending",
+    "proposed_establishment_type": "Food / Retail Permit",
+    "confidence": 0.55,
+    "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
     "id": "est_2de4db5e123c2a2cec9366b7",
     "name": "SWEET WALLY'S",
     "address": "3401 NICHOLASVILLE RD BOOTH FC-09",
@@ -6642,6 +6653,17 @@
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
     "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
+    "id": "est_5f175858f2ed1a4f5d1d552b",
+    "name": "TOASTIES 2",
+    "address": "610 E. HIGH ST.",
+    "is_active": false,
+    "current_score": 100,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
   },
   {
     "id": "est_5e204cd195bca3486493bd43",

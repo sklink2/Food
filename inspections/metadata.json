@@ -3,15 +3,15 @@
   "county_code": 34,
   "source": "https://public.cdpehs.com/KYEnvPBL/VW_PUBLIC_EST_INSP/ShowVW_PUBLIC_EST_INSPTable.aspx?COUNTY=34",
   "source_name": "KYEnvPBL",
-  "updated_at": "2026-12-22T04:04:25-05:00",
+  "updated_at": "2026-12-23T04:04:49-05:00",
   "new_window_days": 30,
-  "total_establishments": 3500,
-  "active_establishments": 2588,
-  "inactive_historical_establishments": 912,
-  "total_inspections": 18651,
-  "new_establishments": 92,
-  "establishments_with_new_inspections": 304,
-  "new_inspection_records_discovered_this_run": 43,
+  "total_establishments": 3501,
+  "active_establishments": 2570,
+  "inactive_historical_establishments": 931,
+  "total_inspections": 18658,
+  "new_establishments": 93,
+  "establishments_with_new_inspections": 288,
+  "new_inspection_records_discovered_this_run": 39,
   "latest_file": "inspection_data-current.json",
   "categories": [
     {
@@ -112,12 +112,12 @@
     {
       "name": "Restaurants",
       "file": "categories/restaurants.json",
-      "count": 982
+      "count": 981
     },
     {
       "name": "Retail Food & Vending",
       "file": "categories/retail-food-and-vending.json",
-      "count": 519
+      "count": 521
     },
     {
       "name": "Schools & Universities",
@@ -131,7 +131,7 @@
     }
   ],
   "classification_version": 17,
-  "classification_needs_review": 636,
+  "classification_needs_review": 638,
   "classification_data_quality_anomalies": 40,
   "apple_classification_calls": 0,
   "apple_classification_matches": 0,
@@ -139,14 +139,14 @@
   "classification_summary_file": "classification_summary.json",
   "schema_version": 3,
   "dataset": "EatLex Fayette County Inspections",
-  "dataset_version": "8e1d0c290406d8b00efd4540f78a4afcad2a988c0d6ee8140721919b933494e1",
+  "dataset_version": "aeaa7213f5eabe85522f9e79eabdd95a5fab54fe8292af36b2fd4c515c418331",
   "data_file": "inspection_data-current.json",
-  "data_sha256": "cba703799b569983bb7d6a14dbb73139a6fbf1801a3bb7f0ea7c62140d3b9dbb",
-  "data_size_bytes": 13836810,
+  "data_sha256": "d501adb0f3d1d35c99dd8da89e342d6d9dc88c6718516e2af8c86a9afedec64f",
+  "data_size_bytes": 13841606,
   "changes_file": "changes.json",
-  "changes_sha256": "e3a6321d07111471bf6250af18d6e5d84e149caf3d72b005b94723128f284ee9",
-  "changes_size_bytes": 12420829,
-  "changes_base_dataset_version": "87b334878c0e22b9afa54aedb84da03e20d9ad95c4bb214edbf762fe1349ff8b",
+  "changes_sha256": "cb5b03e0a01c94ac5b455145e5d9ed187ea5d39a4570afc3cbc6e5423c0654e6",
+  "changes_size_bytes": 12424471,
+  "changes_base_dataset_version": "8e1d0c290406d8b00efd4540f78a4afcad2a988c0d6ee8140721919b933494e1",
   "changes_establishment_count": 2595,
   "deleted_establishment_count": 0,
   "full_refresh_required": false,
