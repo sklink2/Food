@@ -35,24 +35,13 @@
   {
     "id": "est_157795ac9cb9594a850cc0ab",
     "name": "ARLE GLAM GLOW",
-    "address": "2870 RICHMOND ROAD SUITE 130",
+    "address": "2870 RICHMOND ROAD SUITE 130 UNIT 506",
     "is_active": true,
     "current_score": 92,
     "proposed_primary_category": "Other / Needs Review",
     "proposed_establishment_type": "Unknown",
     "confidence": 0.2,
     "reason": "no reliable deterministic classification"
-  },
-  {
-    "id": "est_6c81974ff4f7933ec476d632",
-    "name": "ATOMIC DOGZ",
-    "address": "2572 KNIGHTBRIDGE LANE",
-    "is_active": true,
-    "current_score": 99,
-    "proposed_primary_category": "Retail Food & Vending",
-    "proposed_establishment_type": "Food / Retail Permit",
-    "confidence": 0.55,
-    "reason": "food inspection history without a reliable business-type cue"
   },
   {
     "id": "est_d3555ef3cdcee92d0eec181f",
@@ -1254,17 +1243,6 @@
     "reason": "food inspection history without a reliable business-type cue"
   },
   {
-    "id": "est_43ead9d81d3e7f43efcb10e1",
-    "name": "MJ LEXINGTON OPCO LLC",
-    "address": "2520 NICHOLASVILLE RD",
-    "is_active": true,
-    "current_score": 100,
-    "proposed_primary_category": "Other / Needs Review",
-    "proposed_establishment_type": "Unknown",
-    "confidence": 0.2,
-    "reason": "no reliable deterministic classification"
-  },
-  {
     "id": "est_8c40452fb14b7536b161ccfa",
     "name": "MKT C-AMAZON-DKY5-BACK",
     "address": "1180 NEWTOWN PIKE",
@@ -2420,17 +2398,6 @@
     "reason": "food inspection history without a reliable business-type cue"
   },
   {
-    "id": "est_d688828506d23b90c51ed6e5",
-    "name": "VENTUCKY FOOD LLC",
-    "address": "3349 PRAYTON PLACE",
-    "is_active": true,
-    "current_score": 99,
-    "proposed_primary_category": "Retail Food & Vending",
-    "proposed_establishment_type": "Food / Retail Permit",
-    "confidence": 0.55,
-    "reason": "food inspection history without a reliable business-type cue"
-  },
-  {
     "id": "est_ff1469c4ae6b31306d39a4d2",
     "name": "VFW POST - 680",
     "address": "1494 LEESTOWN ROAD",
@@ -2535,6 +2502,17 @@
     "address": "376 SOUTHLAND DRIVE",
     "is_active": false,
     "current_score": 97,
+    "proposed_primary_category": "Retail Food & Vending",
+    "proposed_establishment_type": "Food / Retail Permit",
+    "confidence": 0.55,
+    "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
+    "id": "est_da4fb882210f8ade4aacc028",
+    "name": "ADIOS CHURROS",
+    "address": "855 HONEYSUCKLE RD",
+    "is_active": false,
+    "current_score": 100,
     "proposed_primary_category": "Retail Food & Vending",
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
@@ -2733,6 +2711,17 @@
     "address": "6270 ATHENS WALNUT HILL RD",
     "is_active": false,
     "current_score": 94,
+    "proposed_primary_category": "Retail Food & Vending",
+    "proposed_establishment_type": "Food / Retail Permit",
+    "confidence": 0.55,
+    "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
+    "id": "est_6c81974ff4f7933ec476d632",
+    "name": "ATOMIC DOGZ",
+    "address": "2572 KNIGHTBRIDGE LANE",
+    "is_active": false,
+    "current_score": 99,
     "proposed_primary_category": "Retail Food & Vending",
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
@@ -5368,6 +5357,17 @@
     "reason": "food inspection history without a reliable business-type cue"
   },
   {
+    "id": "est_a376606b4d338685d353e898",
+    "name": "MIRCHIMEX",
+    "address": "5355 ATHENS BOONESBORO RD",
+    "is_active": false,
+    "current_score": 99,
+    "proposed_primary_category": "Retail Food & Vending",
+    "proposed_establishment_type": "Food / Retail Permit",
+    "confidence": 0.55,
+    "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
     "id": "est_8365a9deb5f28dce10087ed4",
     "name": "MISS DELANEY CAKES",
     "address": "220 RUCCIO WAY SUITE 190",
@@ -5399,6 +5399,17 @@
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
     "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
+    "id": "est_43ead9d81d3e7f43efcb10e1",
+    "name": "MJ LEXINGTON OPCO LLC",
+    "address": "2520 NICHOLASVILLE RD",
+    "is_active": false,
+    "current_score": 100,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
   },
   {
     "id": "est_0b6596a7ca022cd6ac9bbb78",
@@ -5626,6 +5637,17 @@
     "address": "140",
     "is_active": false,
     "current_score": 99,
+    "proposed_primary_category": "Retail Food & Vending",
+    "proposed_establishment_type": "Food / Retail Permit",
+    "confidence": 0.55,
+    "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
+    "id": "est_b3265f2784bbeb0103ae35e6",
+    "name": "PANCHITOS",
+    "address": "481 NEW CIRCLE ROAD",
+    "is_active": false,
+    "current_score": 100,
     "proposed_primary_category": "Retail Food & Vending",
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
@@ -6807,6 +6829,17 @@
     "proposed_establishment_type": "Unknown",
     "confidence": 0.2,
     "reason": "no reliable deterministic classification"
+  },
+  {
+    "id": "est_d688828506d23b90c51ed6e5",
+    "name": "VENTUCKY FOOD LLC",
+    "address": "3349 PRAYTON PLACE",
+    "is_active": false,
+    "current_score": 99,
+    "proposed_primary_category": "Retail Food & Vending",
+    "proposed_establishment_type": "Food / Retail Permit",
+    "confidence": 0.55,
+    "reason": "food inspection history without a reliable business-type cue"
   },
   {
     "id": "est_2fc60ab740202104eaa7e978",
