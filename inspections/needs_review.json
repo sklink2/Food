@@ -891,15 +891,15 @@
     "reason": "food inspection history without a reliable business-type cue"
   },
   {
-    "id": "est_c7675b7c9ac015780935b6aa",
-    "name": "IRIE FLAVORS",
-    "address": "417 GEORGETOWN STREET",
+    "id": "est_d3527c9b095f12dcab79c79d",
+    "name": "IRIE FLAVORZ",
+    "address": "417 GEORGETOWN ST",
     "is_active": true,
-    "current_score": 97,
-    "proposed_primary_category": "Retail Food & Vending",
-    "proposed_establishment_type": "Food / Retail Permit",
-    "confidence": 0.55,
-    "reason": "food inspection history without a reliable business-type cue"
+    "current_score": null,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
   },
   {
     "id": "est_b4fbacdc1fe1247800b3ba94",
@@ -1870,6 +1870,17 @@
     "reason": "food inspection history without a reliable business-type cue"
   },
   {
+    "id": "est_d774fbbfdd0431c93a190bc8",
+    "name": "TACOS CON EL TIO",
+    "address": "1912 SPRING STATION DR",
+    "is_active": true,
+    "current_score": null,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
+  },
+  {
     "id": "est_95e28bbbf9393f3d05ecb26f",
     "name": "TAKO'N MADRES",
     "address": "2005 VERSAILLES RD",
@@ -1996,6 +2007,17 @@
     "address": "144 N. BROADWAY, 1ST FLOOR",
     "is_active": true,
     "current_score": 100,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
+  },
+  {
+    "id": "est_0c2dff310f97b6bc3b3a1c83",
+    "name": "THE RAIL LEXINGTON F&B LLC",
+    "address": "112 TURNER COMMONS WAY",
+    "is_active": true,
+    "current_score": null,
     "proposed_primary_category": "Other / Needs Review",
     "proposed_establishment_type": "Unknown",
     "confidence": 0.2,
@@ -4372,6 +4394,17 @@
     "address": "101 W. LOUDON AVE, SUITE 116",
     "is_active": false,
     "current_score": 98,
+    "proposed_primary_category": "Retail Food & Vending",
+    "proposed_establishment_type": "Food / Retail Permit",
+    "confidence": 0.55,
+    "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
+    "id": "est_c7675b7c9ac015780935b6aa",
+    "name": "IRIE FLAVORS",
+    "address": "417 GEORGETOWN STREET",
+    "is_active": false,
+    "current_score": 97,
     "proposed_primary_category": "Retail Food & Vending",
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
