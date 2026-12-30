@@ -1067,6 +1067,17 @@
     "reason": "no reliable deterministic classification"
   },
   {
+    "id": "est_c87e20fdb1a5c9d5df544769",
+    "name": "LEX-ROOTER",
+    "address": "320 UNITED COURT SUITE #3",
+    "is_active": true,
+    "current_score": 100,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
+  },
+  {
     "id": "est_d171aa9e30cdd1fc68fbc056",
     "name": "LEXINGTON BAKING COLLECTIVE",
     "address": "468 SOUTHLAND DRIVE",
@@ -1098,17 +1109,6 @@
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
     "reason": "food inspection history without a reliable business-type cue"
-  },
-  {
-    "id": "est_3d249271510e44d082df9158",
-    "name": "LOCO ICE",
-    "address": "1763 HEMP HILL DRIVE",
-    "is_active": true,
-    "current_score": 100,
-    "proposed_primary_category": "Other / Needs Review",
-    "proposed_establishment_type": "Unknown",
-    "confidence": 0.2,
-    "reason": "no reliable deterministic classification"
   },
   {
     "id": "est_1550a65dedc09645d1e49a11",
@@ -1694,17 +1694,6 @@
     "reason": "food inspection history without a reliable business-type cue"
   },
   {
-    "id": "est_6081e95c6ec6c3eb2be8d91c",
-    "name": "SAZON MORELENSE",
-    "address": "3529 LANSDOWNE DRIVE",
-    "is_active": true,
-    "current_score": 99,
-    "proposed_primary_category": "Retail Food & Vending",
-    "proposed_establishment_type": "Food / Retail Permit",
-    "confidence": 0.55,
-    "reason": "food inspection history without a reliable business-type cue"
-  },
-  {
     "id": "est_bec1184b55e1dac36a0dbd97",
     "name": "SCAPA",
     "address": "400 LAFAYETTE PARKWAY",
@@ -1736,17 +1725,6 @@
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
     "reason": "food inspection history without a reliable business-type cue"
-  },
-  {
-    "id": "est_71c3358dcd7243a1f1057b00",
-    "name": "SNACK BOX (DBA) CULTURECREST LLC",
-    "address": "101 W LOUDON AVE",
-    "is_active": true,
-    "current_score": 100,
-    "proposed_primary_category": "Other / Needs Review",
-    "proposed_establishment_type": "Unknown",
-    "confidence": 0.2,
-    "reason": "no reliable deterministic classification"
   },
   {
     "id": "est_ff566273a5e8e365f5f0f1d3",
@@ -1868,17 +1846,6 @@
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
     "reason": "food inspection history without a reliable business-type cue"
-  },
-  {
-    "id": "est_d774fbbfdd0431c93a190bc8",
-    "name": "TACOS CON EL TIO",
-    "address": "1912 SPRING STATION DR",
-    "is_active": true,
-    "current_score": null,
-    "proposed_primary_category": "Other / Needs Review",
-    "proposed_establishment_type": "Unknown",
-    "confidence": 0.2,
-    "reason": "no reliable deterministic classification"
   },
   {
     "id": "est_95e28bbbf9393f3d05ecb26f",
@@ -4994,17 +4961,6 @@
     "reason": "food inspection history without a reliable business-type cue"
   },
   {
-    "id": "est_c87e20fdb1a5c9d5df544769",
-    "name": "LEX-ROOTER",
-    "address": "320 UNITED COURT SUITE #3",
-    "is_active": false,
-    "current_score": 100,
-    "proposed_primary_category": "Other / Needs Review",
-    "proposed_establishment_type": "Unknown",
-    "confidence": 0.2,
-    "reason": "no reliable deterministic classification"
-  },
-  {
     "id": "est_fcfcb4289441b6167adaefc0",
     "name": "LEXHANWOORI DBA HANWOORI IN CAMPUS",
     "address": "111 AVENUE OF CHAMPIONS",
@@ -5146,6 +5102,17 @@
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
     "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
+    "id": "est_3d249271510e44d082df9158",
+    "name": "LOCO ICE",
+    "address": "1763 HEMP HILL DRIVE",
+    "is_active": false,
+    "current_score": 100,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
   },
   {
     "id": "est_692d418925cda7882d87d5e9",
@@ -6083,6 +6050,17 @@
     "reason": "food inspection history without a reliable business-type cue"
   },
   {
+    "id": "est_6081e95c6ec6c3eb2be8d91c",
+    "name": "SAZON MORELENSE",
+    "address": "3529 LANSDOWNE DRIVE",
+    "is_active": false,
+    "current_score": 99,
+    "proposed_primary_category": "Retail Food & Vending",
+    "proposed_establishment_type": "Food / Retail Permit",
+    "confidence": 0.55,
+    "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
     "id": "est_4e09dde2ae0b1dcb402ca4db",
     "name": "SCAREFEST",
     "address": "`",
@@ -6154,6 +6132,17 @@
     "address": "1910 GARDEN SPRINGS DRIVE SUITE 110",
     "is_active": false,
     "current_score": null,
+    "proposed_primary_category": "Other / Needs Review",
+    "proposed_establishment_type": "Unknown",
+    "confidence": 0.2,
+    "reason": "no reliable deterministic classification"
+  },
+  {
+    "id": "est_71c3358dcd7243a1f1057b00",
+    "name": "SNACK BOX (DBA) CULTURECREST LLC",
+    "address": "101 W LOUDON AVE",
+    "is_active": false,
+    "current_score": 100,
     "proposed_primary_category": "Other / Needs Review",
     "proposed_establishment_type": "Unknown",
     "confidence": 0.2,
@@ -6957,6 +6946,17 @@
     "address": "3101 RICHMOND ROAD SUITE 304",
     "is_active": false,
     "current_score": 99,
+    "proposed_primary_category": "Retail Food & Vending",
+    "proposed_establishment_type": "Food / Retail Permit",
+    "confidence": 0.55,
+    "reason": "food inspection history without a reliable business-type cue"
+  },
+  {
+    "id": "est_97a110295f022efe00887c26",
+    "name": "WIKI - LICIOUS LEXINGTON",
+    "address": "3256 LANSDOWNE DRIVE",
+    "is_active": false,
+    "current_score": 98,
     "proposed_primary_category": "Retail Food & Vending",
     "proposed_establishment_type": "Food / Retail Permit",
     "confidence": 0.55,
